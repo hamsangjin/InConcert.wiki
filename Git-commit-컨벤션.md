@@ -23,5 +23,9 @@
 1. main 브랜치에 변경사항 생길 경우 꼭 최신 변경사항 merge한 후 진행.
 2. main 브랜치와 기타 작업 브랜치로 분류한다.
 3. 브랜치명
-    - develop/login
-    - develop/borad-create
+    - `main(master)`: 서비스을 직접 배포하는 역할을 하는 브랜치입니다.
+    - `develop(개발)`: feature에서 개발된 내용을 가지고 있는 브랜치입니다.
+        - develop/login
+        - develop/borad-create
+    - `release(배포)`: 배포를 하기 전 내용을 QA(품질 검사)하기 위한 브랜치입니다.
+    - `hotfix(버그 수정)`: main 브랜치로 배포를 하고 나서 버그가 생겼을 때 수정하기 위한 브랜치입니다.

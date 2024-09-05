@@ -1,4 +1,5 @@
 ### 📌 PR은 기능단위로 쪼개기
+![image](https://github.com/user-attachments/assets/7091a309-d218-448f-a98a-a98f8da73cee)
 
 <br>
 
